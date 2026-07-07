@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Drop-safe variant of LTQ-TokenCount.
+  Change vs upstream: LLMTokenUsageSource is now {delta_token_count} (the amount to
+  charge for THE CURRENT event) instead of {total_token_count} (charged once at the
+  end). Combined with the patched ExtractEventTokens.js + EventFlow condition
+  (is_usage_event=true), the quota is debited incrementally, so a mid-stream drop
+  still charges the tokens produced up to the drop point.
+
+  PERFORMANCE NOTE: this policy now runs multiple times per streamed response
+  (~1 for input + ceil(output/CHARGE_THRESHOLD) batches + 1 true-up). With
+  Distributed+Synchronous=true each call is a strongly-consistent cross-MP write.
+  If the added write volume is a concern at very high concurrency, either raise
+  CHARGE_THRESHOLD in ExtractEventTokens.js, or set Synchronous=false for the
+  incremental charges and keep a final synchronous reconciliation.
+-->
+<LLMTokenQuota continueOnError="false" enabled="true" name="LTQ-TokenCount" type="calendar">
+  <DisplayName>LTQ-TokenCount</DisplayName>
+  <Allow count="10000" countRef="verifyapikey.VA-VerifyAPIKey.apiproduct.developer.llmQuota.limit"/>
+  <Interval ref="verifyapikey.VA-VerifyAPIKey.apiproduct.developer.llmQuota.interval">1</Interval>
+  <TimeUnit ref="verifyapikey.VA-VerifyAPIKey.apiproduct.developer.llmQuota.timeunit">minute</TimeUnit>
+  <Identifier ref="google.email"/>
+  <Distributed>true</Distributed>
+  <Synchronous>true</Synchronous>
+  <StartTime>2024-01-01 00:00:00</StartTime>
+  <LLMTokenUsageSource>{delta_token_count}</LLMTokenUsageSource>
+  <LLMModelSource>{model}</LLMModelSource>
+  <CountOnly>true</CountOnly>
+  <SharedName>common-counter</SharedName>
+</LLMTokenQuota>

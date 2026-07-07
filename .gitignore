@@ -1,0 +1,37 @@
+# ============================================================
+# SECURITY: never publish internal state / secrets / backups
+# ============================================================
+
+# OMO internal state: plans, notepads, ledgers, boulder, and
+# UN-sanitized original backups + raw server logs (contain live
+# OAuth tokens, API keys, admin emails, internal IPs).
+.omo/
+.codegraph
+
+# Upstream clone of sidkwon/apigee-llm-token-quota (nested .git, external code).
+# Not republished — our net changes are summarized in the report and preserved
+# under deliverables/apigee-changes/. See: https://github.com/sidkwon/apigee-llm-token-quota
+repo/
+
+# Local environment config (service account email, project, host)
+repo/set-env.sh
+
+# Local auth / secret scratch files (already revoked, but never publish)
+deliverables/load-test/loadtest-secret.txt
+deliverables/load-test/loadtest-apikey.txt
+
+# Raw Cloud Logging dumps (high-PII) — kept private under .omo only
+**/server-apigee-*.json
+**/server-lb-*.json
+**/server-vertex-*.json
+**/server-metrics-*.txt
+**/loadgen-egress-ip.txt
+
+# OAuth token cache / minted tokens (safety net)
+**/*token*.txt
+!deliverables/load-test/token-server.py
+
+# OS / editor noise
+.DS_Store
+*.swp
+__pycache__/

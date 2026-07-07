@@ -1,0 +1,33 @@
+OS Tuning Configuration for High-Concurrency SSE Load Testing
+=============================================================
+
+[Ulimit]
+ulimit -n = 1048576   (confirmed, target met -- no change needed)
+
+[Sysctl Tuning]
+Parameter: net.ipv4.ip_local_port_range
+- BEFORE: 32768 60999
+- AFTER:  1024 65535
+
+Parameter: net.ipv4.tcp_tw_reuse
+- BEFORE: 2
+- AFTER:  1
+
+Parameter: net.core.somaxconn
+- BEFORE: 4096
+- AFTER:  65535
+
+Status: Successfully applied via `sudo sysctl -w`.
+
+[Live re-confirmation snapshot]
+(Values read directly from /proc at telemetry-prep time; confirms AFTER state persists.)
+- /proc/sys/net/ipv4/ip_local_port_range = 1024	65535
+- /proc/sys/net/ipv4/tcp_tw_reuse        = 1
+- /proc/sys/net/core/somaxconn           = 65535
+- ulimit -n                              = 1048576
+
+To make these permanent across reboot, add to /etc/sysctl.d/99-loadtest.conf:
+  net.ipv4.ip_local_port_range = 1024 65535
+  net.ipv4.tcp_tw_reuse = 1
+  net.core.somaxconn = 65535
+then: sudo sysctl --system

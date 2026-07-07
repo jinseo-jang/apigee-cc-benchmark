@@ -1,0 +1,40 @@
+<!--
+  EventFlow change for targets/default.xml  (drop-safe token counting)
+  ===================================================================
+  BEFORE (upstream): LTQ-TokenCount ran ONLY on the final usage frame, so a
+  mid-stream drop charged nothing.
+
+      <EventFlow content-type="text/event-stream">
+        <Response>
+          <Step><Name>JS-ExtractEventTokens</Name></Step>
+          <Step>
+            <Name>LTQ-TokenCount</Name>
+            <Condition>is_final_usage_event = true</Condition>   <!- only at the very end ->
+          </Step>
+          <Step>
+            <Name>DC-CollectTokenCounts</Name>
+            <Condition>is_final_usage_event = true</Condition>
+          </Step>
+        </Response>
+      </EventFlow>
+
+  AFTER (this fix): JS-ExtractEventTokens charges INCREMENTALLY. LTQ-TokenCount runs
+  whenever the JS flags is_usage_event=true (input at start, output in batches,
+  authoritative true-up at end), debiting {delta_token_count} each time. Data
+  collection still logs the authoritative totals once, at the final frame.
+-->
+<EventFlow content-type="text/event-stream">
+  <Response>
+    <Step>
+      <Name>JS-ExtractEventTokens</Name>
+    </Step>
+    <Step>
+      <Name>LTQ-TokenCount</Name>
+      <Condition>is_usage_event = true</Condition>          <!-- incremental: input + output batches + true-up -->
+    </Step>
+    <Step>
+      <Name>DC-CollectTokenCounts</Name>
+      <Condition>is_final_usage_event = true</Condition>    <!-- log authoritative totals once -->
+    </Step>
+  </Response>
+</EventFlow>

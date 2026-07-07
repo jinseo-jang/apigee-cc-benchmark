@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage continueOnError="false" enabled="true" name="AM-SetDefaultEmail">
+  <DisplayName>AM-SetDefaultEmail</DisplayName>
+  <AssignVariable>
+    <Name>google.email</Name>
+    <Value>default-user@example.com</Value>
+  </AssignVariable>
+</AssignMessage>

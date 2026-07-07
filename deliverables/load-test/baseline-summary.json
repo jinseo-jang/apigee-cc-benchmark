@@ -1,0 +1,175 @@
+{
+    "metrics": {
+        "http_req_waiting": {
+            "avg": 0.68968,
+            "min": 0.68968,
+            "med": 0.68968,
+            "max": 0.68968,
+            "p(90)": 0.68968,
+            "p(95)": 0.68968
+        },
+        "vus": {
+            "value": 2,
+            "min": 2,
+            "max": 28
+        },
+        "dropped_iterations": {
+            "rate": 0.30667510962318656,
+            "count": 20
+        },
+        "iterations": {
+            "count": 281,
+            "rate": 4.308785290205771
+        },
+        "http_req_receiving": {
+            "avg": 0.19433,
+            "min": 0.19433,
+            "med": 0.19433,
+            "max": 0.19433,
+            "p(90)": 0.19433,
+            "p(95)": 0.19433
+        },
+        "http_req_failed": {
+            "fails": 1,
+            "passes": 0,
+            "value": 0
+        },
+        "data_sent": {
+            "rate": 10144.030604805472,
+            "count": 661549
+        },
+        "iteration_duration": {
+            "p(90)": 6261.184037,
+            "p(95)": 6557.352353,
+            "avg": 5389.171814448399,
+            "min": 3746.992148,
+            "med": 5335.261714,
+            "max": 8838.856005
+        },
+        "http_req_blocked": {
+            "max": 0.32239,
+            "p(90)": 0.32239,
+            "p(95)": 0.32239,
+            "avg": 0.32239,
+            "min": 0.32239,
+            "med": 0.32239
+        },
+        "http_reqs": {
+            "count": 282,
+            "rate": 4.32411904568693
+        },
+        "http_req_sending": {
+            "min": 0.12907,
+            "med": 847.541334,
+            "max": 2733.035808,
+            "p(90)": 1520.257249,
+            "p(95)": 1829.821002,
+            "avg": 927.3620491190052
+        },
+        "http_req_tls_handshaking": {
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "vus_max": {
+            "value": 30,
+            "min": 10,
+            "max": 30
+        },
+        "ttft": {
+            "med": 848,
+            "max": 2733,
+            "p(90)": 1520,
+            "p(95)": 1830,
+            "avg": 929.2669039145908,
+            "min": 491
+        },
+        "tpot": {
+            "max": 26.392638036809817,
+            "p(90)": 22.89991542562971,
+            "p(95)": 23.715864010845763,
+            "avg": 20.86138740241498,
+            "min": 16.37853107344633,
+            "med": 20.726982733391864
+        },
+        "http_req_duration{expected_response:true}": {
+            "avg": 1.01308,
+            "min": 1.01308,
+            "med": 1.01308,
+            "max": 1.01308,
+            "p(90)": 1.01308,
+            "p(95)": 1.01308
+        },
+        "http_req_connecting": {
+            "p(90)": 0.20381,
+            "p(95)": 0.20381,
+            "avg": 0.20381,
+            "min": 0.20381,
+            "med": 0.20381,
+            "max": 0.20381
+        },
+        "sse_event": {
+            "count": 22676,
+            "rate": 347.7082392907689
+        },
+        "checks": {
+            "passes": 281,
+            "fails": 843,
+            "value": 0.25
+        },
+        "data_received": {
+            "count": 5118567,
+            "rate": 78486.85479193126
+        },
+        "http_req_duration": {
+            "avg": 5369.7787166950375,
+            "min": 1.01308,
+            "med": 5334.3687625,
+            "max": 8838.530965,
+            "p(90)": 6260.3155969,
+            "p(95)": 6554.804142599999
+        }
+    },
+    "setup_data": {
+        "token": "<OAUTH_TOKEN_REDACTED>"
+    },
+    "root_group": {
+        "checks": {
+            "status is 200": {
+                "name": "status is 200",
+                "path": "::status is 200",
+                "id": "6210a8cd14cd70477eba5c5e4cb3fb5f",
+                "passes": 281,
+                "fails": 0
+            },
+            "status is 429": {
+                "name": "status is 429",
+                "path": "::status is 429",
+                "id": "b1562bb027a9dcf66c4a83afc3d4447c",
+                "passes": 0,
+                "fails": 281
+            },
+            "status is 503": {
+                "passes": 0,
+                "fails": 281,
+                "name": "status is 503",
+                "path": "::status is 503",
+                "id": "32c5daf57607967490c53f736f5a7605"
+            },
+            "status is other": {
+                "name": "status is other",
+                "path": "::status is other",
+                "id": "276b7502e64ab5512c208cd007dbc2b8",
+                "passes": 0,
+                "fails": 281
+            }
+        },
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {}
+    }
+}

@@ -1,0 +1,4 @@
+timestamp_utc,pid,cpu_pct,mem_rss_kb,open_fds,sock_total,sock_estab,sock_timewait,sock_closewait
+2026-07-07T04:29:20Z,system,10.7,4954736,1408,136,0,0,0
+2026-07-07T04:29:23Z,system,10.8,4918480,1440,136,0,0,0
+2026-07-07T04:29:25Z,system,9.8,4895900,1440,136,0,0,0

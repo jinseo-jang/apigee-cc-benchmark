@@ -1,0 +1,34 @@
+# Infrastructure Facts — Load Test (Batch 0 tasks 4 & 6)
+# Generated: 2026-07-07
+# Endpoint: https://<APIGEE_HOST>/.../claude-opus-4-8:streamRawPredict
+
+=== TASK 4: Wire Protocol (external LB negotiated HTTP version) ===
+Negotiated HTTP version: HTTP/2 (h2)
+
+Evidence:
+- curl -sI --http2 <endpoint>            -> "HTTP/2 401" (ALPN negotiated h2 at TLS)
+- curl -w "%{http_version}" POST stream  -> http_version=2 http_code=200
+  (real streamRawPredict POST, max_tokens:5, stream:true, valid bronze key)
+- Response header advertises: alt-svc: h3=":443" (HTTP/3 also available)
+- "via: 1.1 google" is the GFE hop label, NOT the client-negotiated version.
+
+Concurrency implication:
+- h2 = multiplexed streams over a SINGLE TCP socket (many concurrent SSE
+  streams share one connection). Do NOT size concurrency as 1 socket/stream.
+  Client must allow multiple streams per connection (h2 default max concurrent
+  streams applies) — plan connection pool + stream multiplexing accordingly.
+
+=== TASK 6: LB Stream / Idle Timeout ===
+Backend service: apigee-bs-custom (global, EXTERNAL_MANAGED, protocol HTTPS)
+Backend timeoutSec: 300   (CONFIRMED == expected 300)
+
+target-https-proxy for this backend: apigee-target-proxy-custom
+  -> url-map: apigee-url-map-custom
+  -> httpKeepAliveTimeoutSec: NOT SET (uses GCP default; no explicit override)
+  No explicit stream-timeout override found on the custom proxy/url-map.
+
+=== VERDICT ===
+Long SSE streams (60s+) SURVIVE. Backend stream timeoutSec=300 (5 min) comfortably
+covers 60s+ streams. Streams exceeding 300s of activity would be cut. Protocol is
+HTTP/2, so size load-test concurrency for multiplexed streams (many streams / socket),
+not one socket per stream.

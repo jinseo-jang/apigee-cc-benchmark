@@ -1,0 +1,241 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: loadtest.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 50 max VUs, 1m30s max duration (incl. graceful stop):
+              * constant_arrival_scenario: 5.00 iterations/s for 1m0s (maxVUs: 10-50, gracefulStop: 30s)
+
+
+running (0m01.0s), 05/10 VUs, 0 complete and 0 interrupted iterations
+constant_arrival_scenario   [   2% ] 05/10 VUs  0m01.0s/1m0s  5.00 iters/s
+
+running (0m02.0s), 10/10 VUs, 0 complete and 0 interrupted iterations
+constant_arrival_scenario   [   3% ] 10/10 VUs  0m02.0s/1m0s  5.00 iters/s
+
+running (0m03.0s), 12/13 VUs, 0 complete and 0 interrupted iterations
+constant_arrival_scenario   [   5% ] 12/13 VUs  0m03.0s/1m0s  5.00 iters/s
+
+running (0m04.0s), 15/15 VUs, 0 complete and 0 interrupted iterations
+constant_arrival_scenario   [   7% ] 15/15 VUs  0m04.0s/1m0s  5.00 iters/s
+
+running (0m05.0s), 17/17 VUs, 1 complete and 0 interrupted iterations
+constant_arrival_scenario   [   8% ] 17/17 VUs  0m05.0s/1m0s  5.00 iters/s
+
+running (0m06.0s), 17/19 VUs, 4 complete and 0 interrupted iterations
+constant_arrival_scenario   [  10% ] 17/19 VUs  0m06.0s/1m0s  5.00 iters/s
+
+running (0m07.0s), 14/19 VUs, 12 complete and 0 interrupted iterations
+constant_arrival_scenario   [  12% ] 14/19 VUs  0m07.0s/1m0s  5.00 iters/s
+
+running (0m08.0s), 10/19 VUs, 21 complete and 0 interrupted iterations
+constant_arrival_scenario   [  13% ] 10/19 VUs  0m08.0s/1m0s  5.00 iters/s
+
+running (0m09.0s), 08/19 VUs, 28 complete and 0 interrupted iterations
+constant_arrival_scenario   [  15% ] 08/19 VUs  0m09.0s/1m0s  5.00 iters/s
+
+running (0m10.0s), 05/19 VUs, 36 complete and 0 interrupted iterations
+constant_arrival_scenario   [  17% ] 05/19 VUs  0m10.0s/1m0s  5.00 iters/s
+
+running (0m11.0s), 01/19 VUs, 45 complete and 0 interrupted iterations
+constant_arrival_scenario   [  18% ] 01/19 VUs  0m11.0s/1m0s  5.00 iters/s
+
+running (0m12.0s), 01/19 VUs, 50 complete and 0 interrupted iterations
+constant_arrival_scenario   [  20% ] 01/19 VUs  0m12.0s/1m0s  5.00 iters/s
+
+running (0m13.0s), 00/19 VUs, 56 complete and 0 interrupted iterations
+constant_arrival_scenario   [  22% ] 00/19 VUs  0m13.0s/1m0s  5.00 iters/s
+
+running (0m14.0s), 00/19 VUs, 61 complete and 0 interrupted iterations
+constant_arrival_scenario   [  23% ] 00/19 VUs  0m14.0s/1m0s  5.00 iters/s
+
+running (0m15.0s), 00/19 VUs, 66 complete and 0 interrupted iterations
+constant_arrival_scenario   [  25% ] 00/19 VUs  0m15.0s/1m0s  5.00 iters/s
+
+running (0m16.0s), 00/19 VUs, 71 complete and 0 interrupted iterations
+constant_arrival_scenario   [  27% ] 00/19 VUs  0m16.0s/1m0s  5.00 iters/s
+
+running (0m17.0s), 01/19 VUs, 75 complete and 0 interrupted iterations
+constant_arrival_scenario   [  28% ] 01/19 VUs  0m17.0s/1m0s  5.00 iters/s
+
+running (0m18.0s), 00/19 VUs, 81 complete and 0 interrupted iterations
+constant_arrival_scenario   [  30% ] 00/19 VUs  0m18.0s/1m0s  5.00 iters/s
+
+running (0m19.0s), 00/19 VUs, 86 complete and 0 interrupted iterations
+constant_arrival_scenario   [  32% ] 00/19 VUs  0m19.0s/1m0s  5.00 iters/s
+
+running (0m20.0s), 00/19 VUs, 91 complete and 0 interrupted iterations
+constant_arrival_scenario   [  33% ] 00/19 VUs  0m20.0s/1m0s  5.00 iters/s
+
+running (0m21.0s), 00/19 VUs, 96 complete and 0 interrupted iterations
+constant_arrival_scenario   [  35% ] 00/19 VUs  0m21.0s/1m0s  5.00 iters/s
+
+running (0m22.0s), 00/19 VUs, 101 complete and 0 interrupted iterations
+constant_arrival_scenario   [  37% ] 00/19 VUs  0m22.0s/1m0s  5.00 iters/s
+
+running (0m23.0s), 00/19 VUs, 106 complete and 0 interrupted iterations
+constant_arrival_scenario   [  38% ] 00/19 VUs  0m23.0s/1m0s  5.00 iters/s
+
+running (0m24.0s), 01/19 VUs, 110 complete and 0 interrupted iterations
+constant_arrival_scenario   [  40% ] 01/19 VUs  0m24.0s/1m0s  5.00 iters/s
+
+running (0m25.0s), 00/19 VUs, 116 complete and 0 interrupted iterations
+constant_arrival_scenario   [  42% ] 00/19 VUs  0m25.0s/1m0s  5.00 iters/s
+
+running (0m26.0s), 00/19 VUs, 121 complete and 0 interrupted iterations
+constant_arrival_scenario   [  43% ] 00/19 VUs  0m26.0s/1m0s  5.00 iters/s
+
+running (0m27.0s), 00/19 VUs, 126 complete and 0 interrupted iterations
+constant_arrival_scenario   [  45% ] 00/19 VUs  0m27.0s/1m0s  5.00 iters/s
+
+running (0m28.0s), 00/19 VUs, 131 complete and 0 interrupted iterations
+constant_arrival_scenario   [  47% ] 00/19 VUs  0m28.0s/1m0s  5.00 iters/s
+
+running (0m29.0s), 00/19 VUs, 136 complete and 0 interrupted iterations
+constant_arrival_scenario   [  48% ] 00/19 VUs  0m29.0s/1m0s  5.00 iters/s
+
+running (0m30.0s), 00/19 VUs, 141 complete and 0 interrupted iterations
+constant_arrival_scenario   [  50% ] 00/19 VUs  0m30.0s/1m0s  5.00 iters/s
+
+running (0m31.0s), 00/19 VUs, 146 complete and 0 interrupted iterations
+constant_arrival_scenario   [  52% ] 00/19 VUs  0m31.0s/1m0s  5.00 iters/s
+
+running (0m32.0s), 00/19 VUs, 151 complete and 0 interrupted iterations
+constant_arrival_scenario   [  53% ] 00/19 VUs  0m32.0s/1m0s  5.00 iters/s
+
+running (0m33.0s), 00/19 VUs, 156 complete and 0 interrupted iterations
+constant_arrival_scenario   [  55% ] 00/19 VUs  0m33.0s/1m0s  5.00 iters/s
+
+running (0m34.0s), 00/19 VUs, 161 complete and 0 interrupted iterations
+constant_arrival_scenario   [  57% ] 00/19 VUs  0m34.0s/1m0s  5.00 iters/s
+
+running (0m35.0s), 00/19 VUs, 166 complete and 0 interrupted iterations
+constant_arrival_scenario   [  58% ] 00/19 VUs  0m35.0s/1m0s  5.00 iters/s
+
+running (0m36.0s), 00/19 VUs, 171 complete and 0 interrupted iterations
+constant_arrival_scenario   [  60% ] 00/19 VUs  0m36.0s/1m0s  5.00 iters/s
+
+running (0m37.0s), 00/19 VUs, 176 complete and 0 interrupted iterations
+constant_arrival_scenario   [  62% ] 00/19 VUs  0m37.0s/1m0s  5.00 iters/s
+
+running (0m38.0s), 00/19 VUs, 181 complete and 0 interrupted iterations
+constant_arrival_scenario   [  63% ] 00/19 VUs  0m38.0s/1m0s  5.00 iters/s
+
+running (0m39.0s), 00/19 VUs, 186 complete and 0 interrupted iterations
+constant_arrival_scenario   [  65% ] 00/19 VUs  0m39.0s/1m0s  5.00 iters/s
+
+running (0m40.0s), 00/19 VUs, 191 complete and 0 interrupted iterations
+constant_arrival_scenario   [  67% ] 00/19 VUs  0m40.0s/1m0s  5.00 iters/s
+
+running (0m41.0s), 00/19 VUs, 196 complete and 0 interrupted iterations
+constant_arrival_scenario   [  68% ] 00/19 VUs  0m41.0s/1m0s  5.00 iters/s
+
+running (0m42.0s), 00/19 VUs, 201 complete and 0 interrupted iterations
+constant_arrival_scenario   [  70% ] 00/19 VUs  0m42.0s/1m0s  5.00 iters/s
+
+running (0m43.0s), 00/19 VUs, 206 complete and 0 interrupted iterations
+constant_arrival_scenario   [  72% ] 00/19 VUs  0m43.0s/1m0s  5.00 iters/s
+
+running (0m44.0s), 00/19 VUs, 211 complete and 0 interrupted iterations
+constant_arrival_scenario   [  73% ] 00/19 VUs  0m44.0s/1m0s  5.00 iters/s
+
+running (0m45.0s), 00/19 VUs, 216 complete and 0 interrupted iterations
+constant_arrival_scenario   [  75% ] 00/19 VUs  0m45.0s/1m0s  5.00 iters/s
+
+running (0m46.0s), 00/19 VUs, 221 complete and 0 interrupted iterations
+constant_arrival_scenario   [  77% ] 00/19 VUs  0m46.0s/1m0s  5.00 iters/s
+
+running (0m47.0s), 00/19 VUs, 226 complete and 0 interrupted iterations
+constant_arrival_scenario   [  78% ] 00/19 VUs  0m47.0s/1m0s  5.00 iters/s
+
+running (0m48.0s), 00/19 VUs, 231 complete and 0 interrupted iterations
+constant_arrival_scenario   [  80% ] 00/19 VUs  0m48.0s/1m0s  5.00 iters/s
+
+running (0m49.0s), 01/19 VUs, 235 complete and 0 interrupted iterations
+constant_arrival_scenario   [  82% ] 01/19 VUs  0m49.0s/1m0s  5.00 iters/s
+
+running (0m50.0s), 02/19 VUs, 239 complete and 0 interrupted iterations
+constant_arrival_scenario   [  83% ] 02/19 VUs  0m50.0s/1m0s  5.00 iters/s
+
+running (0m51.0s), 07/19 VUs, 239 complete and 0 interrupted iterations
+constant_arrival_scenario   [  85% ] 07/19 VUs  0m51.0s/1m0s  5.00 iters/s
+
+running (0m52.0s), 12/19 VUs, 239 complete and 0 interrupted iterations
+constant_arrival_scenario   [  87% ] 12/19 VUs  0m52.0s/1m0s  5.00 iters/s
+
+running (0m53.0s), 17/19 VUs, 239 complete and 0 interrupted iterations
+constant_arrival_scenario   [  88% ] 17/19 VUs  0m53.0s/1m0s  5.00 iters/s
+
+running (0m54.0s), 20/21 VUs, 239 complete and 0 interrupted iterations
+constant_arrival_scenario   [  90% ] 20/21 VUs  0m54.0s/1m0s  5.00 iters/s
+
+running (0m55.0s), 23/23 VUs, 239 complete and 0 interrupted iterations
+constant_arrival_scenario   [  92% ] 23/23 VUs  0m55.0s/1m0s  5.00 iters/s
+
+running (0m56.0s), 21/24 VUs, 245 complete and 0 interrupted iterations
+constant_arrival_scenario   [  93% ] 21/24 VUs  0m56.0s/1m0s  5.00 iters/s
+
+running (0m57.0s), 14/24 VUs, 257 complete and 0 interrupted iterations
+constant_arrival_scenario   [  95% ] 14/24 VUs  0m57.0s/1m0s  5.00 iters/s
+
+running (0m58.0s), 11/24 VUs, 265 complete and 0 interrupted iterations
+constant_arrival_scenario   [  97% ] 11/24 VUs  0m58.0s/1m0s  5.00 iters/s
+
+running (0m59.0s), 12/24 VUs, 269 complete and 0 interrupted iterations
+constant_arrival_scenario   [  98% ] 12/24 VUs  0m59.0s/1m0s  5.00 iters/s
+
+running (1m00.0s), 06/24 VUs, 280 complete and 0 interrupted iterations
+constant_arrival_scenario   [ 100% ] 06/24 VUs  1m00.0s/1m0s  5.00 iters/s
+
+running (1m01.0s), 01/24 VUs, 285 complete and 0 interrupted iterations
+constant_arrival_scenario ↓ [ 100% ] 06/24 VUs  1m0s  5.00 iters/s
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 1144   18.677465/s
+    checks_succeeded...: 25.00% 286 out of 1144
+    checks_failed......: 75.00% 858 out of 1144
+
+    ✗ status is 200
+      ↳  16% — ✓ 46 / ✗ 240
+    ✗ status is 429
+      ↳  83% — ✓ 240 / ✗ 46
+    ✗ status is 503
+      ↳  0% — ✓ 0 / ✗ 286
+    ✗ status is other
+      ↳  0% — ✓ 0 / ✗ 286
+
+    CUSTOM
+    sse_event......................: 3743   61.109921/s
+    tpot...........................: avg=21.2ms   min=18.72ms  med=21.02ms  max=25.63ms  p(90)=22.68ms  p(95)=23.63ms 
+    ttft...........................: avg=1.07s    min=601ms    med=848.5ms  max=4.28s    p(90)=1.85s    p(95)=1.94s   
+
+    HTTP
+    http_req_duration..............: avg=1.03s    min=883.16µs med=146.12ms max=8.85s    p(90)=5.31s    p(95)=5.94s   
+      { expected_response:true }...: avg=883.16µs min=883.16µs med=883.16µs max=883.16µs p(90)=883.16µs p(95)=883.16µs
+    http_req_failed................: 0.00%  0 out of 1
+    http_reqs......................: 287    4.685693/s
+
+    EXECUTION
+    dropped_iterations.............: 14     0.22857/s
+    iteration_duration.............: avg=1.03s    min=136.65ms med=146.34ms max=8.85s    p(90)=5.31s    p(95)=5.95s   
+    iterations.....................: 286    4.669366/s
+    vus............................: 1      min=0       max=23
+    vus_max........................: 24     min=10      max=24
+
+    NETWORK
+    data_received..................: 2.0 MB 33 kB/s
+    data_sent......................: 695 kB 11 kB/s
+
+
+
+
+running (1m01.3s), 00/24 VUs, 286 complete and 0 interrupted iterations
+constant_arrival_scenario ✓ [ 100% ] 00/24 VUs  1m0s  5.00 iters/s
